@@ -1,0 +1,31 @@
+/*Fundo da página*/
+
+body {
+    background-color: aquamarine;
+    background-image: url('imagens/11134265.jpg') ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/*Container Central*/
+.container {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    margin: 100px auto;
+    width: 60%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Título */
+.titulo {
+    color: #2c3e50;
+}
+
+/* Parágrafo */
+.paragrafo {
+    color: #555;
+    font-size: 18px;
+}
